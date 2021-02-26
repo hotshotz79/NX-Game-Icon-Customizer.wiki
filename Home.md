@@ -1,6 +1,6 @@
 Welcome to the **[Nintendo Switch] Game Icon Customizer** 🎮 (NX-GIC) wiki!
 
-Please note the following before moving to the next page, Getting Started
+Please note the following before moving to the next page, [Overview](https://github.com/hotshotz79/NX-Game-Icon-Customizer/wiki/Overview)
 
 **Switch Requirements:**
 * [Atmosphère w/ Fusee Primary](https://github.com/Atmosphere-NX/Atmosphere) - Custom Firmware
