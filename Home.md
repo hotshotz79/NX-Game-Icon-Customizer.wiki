@@ -7,7 +7,7 @@ Please note the following before moving to the next page, [Overview](https://git
 * [Sys-Tweak](https://github.com/p-sam/switch-sys-tweak) - Module for allowing custom game icons
 
 **PC Requirements:**
-* Application requires Microsoft .NET Framework 4.5
+* Microsoft .NET Framework 4.5
 
 
 ***
