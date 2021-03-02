@@ -14,6 +14,8 @@
 
 * **Add** button allows users to create their own custom game icons
 * Users will need to enter the correct #️⃣ **Title ID** (manually or use the find feature)
-* Any icons manually added will be saved to the output folder (Queue) as well as to the **[Main]** folder
+* Any icons manually added will be saved to the **Output** folder (Queue) as well as to the **[Main]** folder
 
 ### Transfer
+
+* **Transfer** button allows users to take the currently queued customs icons and upload them
