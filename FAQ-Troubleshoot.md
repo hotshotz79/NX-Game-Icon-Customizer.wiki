@@ -14,6 +14,10 @@ A. Image might be over 128K in file size, check icon.jpg for the Title ID (game)
 
 A. Assuming Sys-Tweak is installed and working, confirm folder name (Title ID) matches with the game's ID
 
+**Q. Can you add XYZ feature to the tool?
+
+A. Open up a new Issue tracker and I'll see when I get time to do it
+
 **Q. I have more questions...?**
 
 A. Message me on GBATemp or Reddit
